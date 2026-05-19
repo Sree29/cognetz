@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | Cognetz</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="careers-page">
+  <!-- Unified Global Navbar -->
+  <nav class="global-nav">
+    <div class="nav-container">
+      <a href="./index.html" class="logo">
+        <span class="logo-accent">C</span>ognetz
+      </a>
+      <div class="nav-links">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./faq.html" class="nav-link">FAQ</a>
+        <a href="./career.html" class="nav-link active">Careers</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cyber Background Canvas -->
+  <canvas id="careers-bg-canvas"></canvas>
+
+  <!-- Hero Section -->
+  <!-- Hero Section -->
+  <section class="careers-hero">
+    <div class="hero-glow-orb orb-1"></div>
+    <div class="hero-gateway-container">
+      
+      <!-- Left Column: High-End Agency Pitch & Stats -->
+      <div class="gateway-pitch-column">
+        <div class="careers-tag"><i class="ti ti-crown"></i> Join the Core Network</div>
+        <h1 class="careers-title">Redefining the <span class="gradient-text-neon">Future</span> of IT</h1>
+        <p class="careers-subtitle">Where Innovation Meets Opportunity</p>
+        <p class="careers-desc">
+          At Cognetz, we are more than just an IT company; we are a collective of creators, builders, and pioneers dedicated to shaping the next digital frontier. We combine cutting-edge technology with collaborative freedom to empower you to thrive.
+        </p>
+
+        <!-- Left Side: Small Cards in a Single Row -->
+        <div class="left-mini-cards-row">
+          <div class="lmc-card lmc-cyan">
+            <div class="lmc-top">
+              <span class="lmc-num">01</span>
+              <i class="ti ti-cpu lmc-icon"></i>
+            </div>
+            <h5>Future-Proof Tech</h5>
+            <p>Cutting-edge stacks &amp; mentoring</p>
+          </div>
+          <div class="lmc-card lmc-purple">
+            <div class="lmc-top">
+              <span class="lmc-num">02</span>
+              <i class="ti ti-users lmc-icon"></i>
+            </div>
+            <h5>Dynamic Synergy</h5>
+            <p>Creative collaborative workspaces</p>
+          </div>
+          <div class="lmc-card lmc-green">
+            <div class="lmc-top">
+              <span class="lmc-num">03</span>
+              <i class="ti ti-world lmc-icon"></i>
+            </div>
+            <h5>Global Scale</h5>
+            <p>100% borderless remote</p>
+          </div>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="#openings-portal" class="cta-primary-btn">Explore Opportunities <i class="ti ti-arrow-right"></i></a>
+          <a href="#culture" class="cta-secondary-btn">Our Culture</a>
+        </div>
+      </div>
+
+      <!-- Right Column: Animated Live Network Graph -->
+      <div class="gateway-visual-column">
+        <div class="network-graph-shell">
+          <div class="network-shell-header">
+            <span class="net-status-dot"></span>
+            <span class="net-shell-title">cognetz.network — live graph</span>
+            <span class="net-ping">PING 12ms</span>
+          </div>
+          <canvas id="network-canvas" class="network-canvas"></canvas>
+          <div class="network-overlay-badges">
+            <div class="net-badge nb-1"><i class="ti ti-users"></i> 200+ Members</div>
+            <div class="net-badge nb-2"><i class="ti ti-world"></i> Global Nodes</div>
+            <div class="net-badge nb-3"><i class="ti ti-trending-up"></i> Live Growth</div>
+          </div>
+          <div class="network-footer-bar">
+            <span class="nf-item"><span class="nf-dot dot-cyan"></span>Operations</span>
+            <span class="nf-item"><span class="nf-dot dot-purple"></span>Development</span>
+            <span class="nf-item"><span class="nf-dot dot-green"></span>Strategy</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Our Culture Section -->
+  <section id="culture" class="culture-section">
+    <div class="culture-container">
+
+      <!-- Image on the LEFT -->
+      <div class="culture-visual">
+        <div class="culture-img-frame">
+          <div class="frame-glow"></div>
+          <img src="./career_culture.png" alt="Our Culture at Cognetz" class="culture-img">
+        </div>
+      </div>
+
+      <!-- Text on the RIGHT -->
+      <div class="culture-content">
+        <div class="section-tag">Inside Cognetz</div>
+        <h2 class="section-title">Our Culture</h2>
+        <p class="section-desc">
+          At the heart of Cognetz is a culture of creativity, collaboration, and continuous learning. We foster an environment where every team member's voice is valued, ideas are encouraged, and excellence is the standard. Our team embodies a passion for innovation and a drive to deliver exceptional results for our clients.
+        </p>
+        <div class="culture-highlights">
+          <div class="highlight-item">
+            <i class="ti ti-flame"></i>
+            <span>Creativity First</span>
+          </div>
+          <div class="highlight-item">
+            <i class="ti ti-users"></i>
+            <span>Deep Collaboration</span>
+          </div>
+          <div class="highlight-item">
+            <i class="ti ti-school"></i>
+            <span>Continuous Learning</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Why Cognetz Section -->
+  <section class="why-cognetz-grid-section">
+    <div class="grid-header">
+      <div class="section-tag">Benefits</div>
+      <h2 class="section-title">Why <em>Cognetz?</em></h2>
+      <p class="section-subtitle">We empower our team with the tools, growth, and flexibility needed to thrive.</p>
+    </div>
+
+    <div class="benefits-grid">
+      <!-- Benefit 1 -->
+      <div class="benefit-card">
+        <div class="benefit-glow"></div>
+        <div class="benefit-icon-box"><i class="ti ti-bolt"></i></div>
+        <h3>Innovative Projects</h3>
+        <p>Work on cutting-edge projects that push the boundaries of technology and creativity.</p>
+      </div>
+
+      <!-- Benefit 2 -->
+      <div class="benefit-card">
+        <div class="benefit-glow"></div>
+        <div class="benefit-icon-box"><i class="ti ti-trending-up"></i></div>
+        <h3>Professional Growth</h3>
+        <p>We invest in your growth with ongoing training, mentorship, and career development opportunities.</p>
+      </div>
+
+      <!-- Benefit 3 -->
+      <div class="benefit-card">
+        <div class="benefit-glow"></div>
+        <div class="benefit-icon-box"><i class="ti ti-messages"></i></div>
+        <h3>Collaborative Environment</h3>
+        <p>Join a team that values collaboration, open communication, and mutual respect.</p>
+      </div>
+
+      <!-- Benefit 4 -->
+      <div class="benefit-card">
+        <div class="benefit-glow"></div>
+        <div class="benefit-icon-box"><i class="ti ti-world"></i></div>
+        <h3>Impactful Work</h3>
+        <p>Make a difference by contributing to solutions that empower businesses worldwide.</p>
+      </div>
+
+      <!-- Benefit 5 -->
+      <div class="benefit-card">
+        <div class="benefit-glow"></div>
+        <div class="benefit-icon-box"><i class="ti ti-scale-balance"></i></div>
+        <h3>Work-Life Balance</h3>
+        <p>We believe in work-life balance, ensuring our team members have the flexibility they need to excel both professionally and personally.</p>
+      </div>
+
+      <!-- Benefit 6 -->
+      <div class="benefit-card">
+        <div class="benefit-glow"></div>
+        <div class="benefit-icon-box"><i class="ti ti-device-laptop"></i></div>
+        <h3>Flexible Working</h3>
+        <p>Enjoy the flexibility of remote work options and adaptable schedules to fit your lifestyle.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horizontal Scroll Pinning Portal Section -->
+  <section class="horizontal-pin-wrapper" id="openings-portal">
+    <div class="horizontal-slide-track">
+      
+      <!-- Slide 1: Welcome Intro -->
+      <div class="slide-item slide-intro">
+        <div class="intro-badge"><i class="ti ti-activity"></i> Careers Portal</div>
+        <h2>Step Into the <br><em>Future</em> of IT</h2>
+        <p>Scroll down to explore our active roles in a 3D interactive horizontal pipeline. Click any card to unlock requirements and responsibilities.</p>
+        <div class="scroll-hint">
+          <span>Scroll down to slide</span>
+          <div class="scroll-arrow-anim">
+            <i class="ti ti-chevrons-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Operations Manager -->
+      <div class="slide-item card-slide" data-role="ops-manager">
+        <div class="slide-glow"></div>
+        <div class="card-slide-header">
+          <span class="role-dept">Operations & Client Relations</span>
+          <h3>Operations Manager</h3>
+          <p class="role-brief">Act as the primary point of contact for clients, ensuring their needs are met and projects run seamlessly.</p>
+        </div>
+        <div class="card-slide-tags">
+          <span><i class="ti ti-briefcase"></i> Full-time</span>
+          <span><i class="ti ti-map-pin"></i> Remote / Hybrid</span>
+          <span><i class="ti ti-clock"></i> Immediate</span>
+        </div>
+        <div class="card-slide-footer">
+          <button class="unlock-btn">
+            <span>Unlock Role Details</span>
+            <i class="ti ti-key"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Slide 3: Business Development Executive -->
+      <div class="slide-item card-slide" data-role="bde">
+        <div class="slide-glow"></div>
+        <div class="card-slide-header">
+          <span class="role-dept">Sales & Expansion</span>
+          <h3>Business Development Executive</h3>
+          <p class="role-brief">Identify new business opportunities and partnerships to drive company growth and maintain client relations.</p>
+        </div>
+        <div class="card-slide-tags">
+          <span><i class="ti ti-briefcase"></i> Full-time</span>
+          <span><i class="ti ti-map-pin"></i> Remote</span>
+          <span><i class="ti ti-chart-line"></i> Sales Growth</span>
+        </div>
+        <div class="card-slide-footer">
+          <button class="unlock-btn">
+            <span>Unlock Role Details</span>
+            <i class="ti ti-key"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Slide 4: Custom Fast Apply Portal -->
+      <div class="slide-item slide-apply">
+        <div class="apply-icon"><i class="ti ti-send"></i></div>
+        <h3>How to Apply</h3>
+        <p>Ready to join the innovation? Send your resume and cover letter directly to our recruitment mailbox.</p>
+        <div class="apply-email-box">
+          <span class="email-label">Careers Mailbox</span>
+          <a href="mailto:career@cognetz.com" class="email-link">career@cognetz.com</a>
+        </div>
+        <p class="email-hint"><i class="ti ti-info-circle"></i> Include the position title in the subject line.</p>
+        <a href="mailto:career@cognetz.com?subject=Job%20Application%20-%20Cognetz" class="apply-action-btn">
+          Apply Now <i class="ti ti-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3D Holographic Detail Modals -->
+  <div class="hologram-modal" id="modal-ops-manager">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container">
+      <button class="modal-close-btn"><i class="ti ti-x"></i></button>
+      <div class="modal-hologram-card">
+        <div class="modal-glow-border"></div>
+        <div class="modal-card-header">
+          <span class="role-dept">Operations & Client Relations</span>
+          <h2>Operations Manager</h2>
+        </div>
+        <div class="modal-card-body">
+          <div class="modal-details-grid">
+            <div class="modal-block">
+              <h3><i class="ti ti-list-check"></i> Key Responsibilities</h3>
+              <ul>
+                <li>Act as the primary point of contact for clients, ensuring their needs are met with excellence</li>
+                <li>Oversee daily agency operations and ensure the smooth, timely execution of client projects</li>
+                <li>Coordinate with internal cross-functional teams to resolve project bottlenecks and technical issues promptly</li>
+                <li>Prepare and present detailed operational performance reports to the management board</li>
+              </ul>
+            </div>
+            <div class="modal-block">
+              <h3><i class="ti ti-certificate"></i> Key Requirements</h3>
+              <ul>
+                <li>Excellent interpersonal and communication skills (verbal and written)</li>
+                <li>Strong organizational, leadership, and multitasking abilities under tight schedules</li>
+                <li>Basic understanding of modern project management tools (Jira, ClickUp, Asana) and workflows</li>
+                <li>Problem-solving mindset with high attention to detail and proactive critical thinking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-card-footer">
+          <a href="mailto:career@cognetz.com?subject=Application%20for%20Operations%20Manager" class="modal-apply-btn">
+            <i class="ti ti-mail"></i> Send Application Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hologram-modal" id="modal-bde">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container">
+      <button class="modal-close-btn"><i class="ti ti-x"></i></button>
+      <div class="modal-hologram-card">
+        <div class="modal-glow-border"></div>
+        <div class="modal-card-header">
+          <span class="role-dept">Sales & Expansion</span>
+          <h2>Business Development Executive</h2>
+        </div>
+        <div class="modal-card-body">
+          <div class="modal-details-grid">
+            <div class="modal-block">
+              <h3><i class="ti ti-list-check"></i> Key Responsibilities</h3>
+              <ul>
+                <li>Identify and cultivate new business opportunities and strategic partnerships to drive company growth</li>
+                <li>Develop and maintain strong, trust-based client relationships with continuous engagement</li>
+                <li>Conduct thorough market research to identify rising digital trends and potential customer needs</li>
+                <li>Prepare and deliver highly effective sales presentations, project proposals, and estimates</li>
+              </ul>
+            </div>
+            <div class="modal-block">
+              <h3><i class="ti ti-certificate"></i> Key Requirements</h3>
+              <ul>
+                <li>Excellent persuasive communication, presentation, and negotiation skills</li>
+                <li>Strong analytical ability with a track record of creative problem-solving</li>
+                <li>Highly motivated to work independently with strong self-discipline as well as in collaborative environments</li>
+                <li>Basic knowledge of CRM tools (HubSpot, Salesforce) and modern B2B sales cycles is a major plus</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-card-footer">
+          <a href="mailto:career@cognetz.com?subject=Application%20for%20Business%20Development%20Executive" class="modal-apply-btn">
+            <i class="ti ti-mail"></i> Send Application Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="careers-footer">
+    <p>&copy; 2026 Cognetz. All Rights Reserved. Redefining growth through innovation.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="./career.js"></script>
+</body>
+
+</html>
